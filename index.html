@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | News homepage</title>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="left-header"><img src="./assets/images/logo.svg"></div>
+      <div class="right-mobile-header">
+        <nav class="nav-moblie-links">
+          <div id="close">
+            <img src="./assets/images/icon-menu-close.svg" alt="">
+          </div>
+          
+          <ul>
+            <li>Home</li>
+            <li>New</li>
+            <li>Popular</li>
+            <li>Trending</li>
+            <li>Categories</li>
+          </ul>
+        </nav>
+      </div>
+      <div class="right-header">
+        <nav class="nav-links">
+          <div id="menu">
+            <img src="./assets/images/icon-menu.svg" alt="">
+          </div>
+          
+          <ul>
+            <li>Home</li>
+            <li>New</li>
+            <li>Popular</li>
+            <li>Trending</li>
+            <li>Categories</li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    <!-- header stops here -->
+    <!-- content section start-->
+     <div class="content">
+      <!-- first layer start -->
+      <div class="first-layer">
+        <div class="mini-banner"></div>
+        <div class="mini-content">
+          <div class="mini-content-leftSide">
+            <h1>The Bright Future of Web 3.0?</h1>
+          </div>
+          <div class="mini-content-rightSide">
+            <p>  We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. 
+            But is it really fulfilling its promise?</p>
+            <button>Read more</button>
+          </div>
+        </div>
+      </div>
+      <!-- first layer stop -->
+       <!-- second layer start -->
+      <div class="second-layer">
+        <h1>New</h1>
+        <div class="lastest-news">
+          <h3>  Hydrogen VS Electric Cars</h3>
+          <p>  Will hydrogen-fueled cars ever catch up to EVs?</p>
+        </div>
+        <div class="lastest-news">
+        <h3>  The Downsides of AI Artistry</h3>
+          <p>    What are the possible adverse effects of on-demand AI image generation?</p>
+        </div>
+        <div class="lastest-news">
+          <h3>Is VC Funding Drying Up?</h3>
+          <p>  Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+        </div>
+      </div>
+      <!-- second layer start -->
+     </div>
+     <!-- content section stop -->
+      <!-- third layer start -->
+       <div class="third-layer">
+        <div class="update-box">
+          <div class="img-desp">
+            <img src="./assets/images/image-retro-pcs.jpg">
+          </div>
+          <div class="content-desp">
+            <h1>01</h1>
+            <h3>Reviving Retro PCs</h3>
+            <p>What happens when old PCs are given modern upgrades?</p>
+          </div>
+          
+        </div>
+        <div class="update-box">
+         <div class="img-desp">
+            <img src="./assets/images/image-top-laptops.jpg">
+          </div>
+          <div class="content-desp">
+            <h1>02</h1>
+            <h3>Top 10 Laptops of 2022</h3>
+            <p> Our best picks for various needs and budgets.</p>
+        </div>
+        </div>
+        <div class="update-box">
+           <div class="img-desp">
+            <img src="./assets/images/image-gaming-growth.jpg">
+          </div>
+          <div class="content-desp">
+            <h1>03</h1>
+            <h3>The Growth of Gaming</h3>
+            <p> How the pandemic has sparked fresh opportunities.</p>
+        </div>
+       </div>
+       <!-- third layer stops -->
+  </div>
+</body>
+<script>
+  alert("me");
+  const menu = document.getElementById("menu");
+  const menuClose = document.getElementById("close");
+  const rightmobileheader = document.querySelector(".right-mobile-header");
+   function showMenu() {
+     if (rightmobileheader.style.display = "none") {
+          rightmobileheader.style.display = "block";
+     } else {
+      rightmobileheader.style.display = "none";
+     }
+   }
+   function close() {
+        if (rightmobileheader.style.display = "block") {
+          rightmobileheader.style.display = "none";
+     } else {
+      rightmobileheader.style.display = "none";
+     }
+   }
+   
+   menuClose.addEventListener("click", close)
+   menu.addEventListener("click", showMenu);
+
+</script>
+</html> 
